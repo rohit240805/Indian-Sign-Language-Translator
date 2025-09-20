@@ -1,0 +1,38 @@
+﻿__pycache__/
+*.py[cod]
+*.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Python packaging
+*.egg-info/
+dist/
+build/
+
+# SQLite DB
+*.sqlite3
+db.sqlite3
+
+# Environment variables
+.env
+.env.*
+
+# Django static/media
+/staticfiles/
+/media/
+
+# IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# node modules
+node_modules/
+
+# Logs
+*.log
